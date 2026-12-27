@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informativa sulla Privacy — Radiosveglia</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f6f7;
+      --card: #ffffff;
+      --text: #1c1c1e;
+      --muted: #636366;
+      --border: #e5e5ea;
+      --accent: #d97706;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #141416;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --border: #2c2c2e;
+        --accent: #ff9f0a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 26px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+    h2 { margin: 26px 0 8px; font-size: 18px; }
+    p, li { color: var(--text); font-size: 15px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 20px; }
+    .badge {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 28px 0;
+    }
+    a { color: var(--accent); }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">Radiosveglia (Radio-sveglia) · iOS &amp; iPadOS</div>
+    <h1>Informativa sulla Privacy</h1>
+    <p class="meta">Ultimo aggiornamento: 27 dicembre 2026</p>
+
+    <p><strong>Radiosveglia</strong> non raccoglie, non memorizza su server esterni e non condivide alcun dato personale. L'app non richiede account, non mostra pubblicità e non utilizza SDK di analisi o tracciamento.</p>
+
+    <h2>Dati salvati sul dispositivo</h2>
+    <p>Tutte le preferenze (sveglie, orari, stazioni radio preferite, stazioni aggiunte o importate, impostazioni del Comodino e colore scelto) vengono salvate esclusivamente nella memoria locale del tuo dispositivo (iPhone o iPad) tramite <code>UserDefaults</code> e non lasciano il dispositivo.</p>
+
+    <h2>Connessioni di rete</h2>
+    <ul>
+      <li><strong>Streaming radio:</strong> quando riproduci una stazione, effettui un test audio o esegui la verifica degli stream, l'iPhone si collega direttamente all'URL pubblico dell'emittente scelta.</li>
+      <li><strong>Radio Browser API:</strong> la ricerca di nuove stazioni italiane e la verifica di eventuali URL sostitutivi contattano esclusivamente i server pubblici di Radio Browser (<code>api.radio-browser.info</code>) senza inviare identificativi personali.</li>
+      <li><strong>Elenco remoto opzionale:</strong> se lasci attiva la sincronizzazione o inserisci un URL personalizzato, l'app scarica un file JSON statico contenente solo l'elenco delle stazioni radio.</li>
+    </ul>
+
+    <h2>Permessi di sistema</h2>
+    <ul>
+      <li><strong>AlarmKit (Sveglie di sistema):</strong> usato unicamente per programmare le sveglie direttamente sul dispositivo.</li>
+      <li><strong>Audio in background e sensore di prossimità:</strong> usati per riprodurre la radio scelta e spegnere lo schermo quando l'iPhone è appoggiato a faccia in giù in modalità Comodino.</li>
+    </ul>
+
+    <h2>Contatti</h2>
+    <p>Per domande su questa informativa: <a href="mailto:livio@dalloro.org">livio@dalloro.org</a></p>
+
+    <hr />
+
+    <h2>Privacy Policy (English Summary)</h2>
+    <p><strong>Radiosveglia</strong> does not collect, track, sell, or transmit any personal data. There are no user accounts, ads, analytics, or third-party tracking SDKs. All alarms, preferences, and custom stations are stored strictly on-device using <code>UserDefaults</code>. Network requests are made directly to user-selected radio stream URLs, the public Radio Browser directory (<code>api.radio-browser.info</code>) when searching/verifying streams, and an optional static station-list JSON URL configured in Settings. Contact: <a href="mailto:livio@dalloro.org">livio@dalloro.org</a>.</p>
+  </main>
+</body>
+</html>
