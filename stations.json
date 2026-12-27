@@ -5,7 +5,7 @@
     "shortName": "R1",
     "subtitle": "Notizie, GR1 e sport",
     "streamURL": "https://icestreaming.rai.it/1.mp3",
-    "fallbackURL": "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S16355530/Q4zh3NTu28Rx/icecast",
+    "fallbackURL": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=162834&output=16",
     "radioBrowserQuery": "Rai Radio 1",
     "isDefaultFavorite": true
   },
