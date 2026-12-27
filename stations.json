@@ -1,0 +1,192 @@
+[
+  {
+    "id": "rai1",
+    "name": "RAI Radio 1",
+    "shortName": "R1",
+    "subtitle": "Notizie, GR1 e sport",
+    "streamURL": "https://icestreaming.rai.it/1.mp3",
+    "fallbackURL": "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S16355530/Q4zh3NTu28Rx/icecast",
+    "radioBrowserQuery": "Rai Radio 1",
+    "isDefaultFavorite": true
+  },
+  {
+    "id": "rai2",
+    "name": "RAI Radio 2",
+    "shortName": "R2",
+    "subtitle": "Intrattenimento e musica",
+    "streamURL": "https://icestreaming.rai.it/2.mp3",
+    "fallbackURL": "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S35942484/yp5F67151K92/icecast",
+    "radioBrowserQuery": "Rai Radio 2",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "rai3",
+    "name": "RAI Radio 3",
+    "shortName": "R3",
+    "subtitle": "Cultura e classica",
+    "streamURL": "https://icestreaming.rai.it/3.mp3",
+    "fallbackURL": "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S56630579/yEbkcBtIoSwd/icecast",
+    "radioBrowserQuery": "Rai Radio 3",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "isoradio",
+    "name": "RAI Isoradio",
+    "shortName": "ISO",
+    "subtitle": "Viabilità e traffico",
+    "streamURL": "https://icestreaming.rai.it/6.mp3",
+    "fallbackURL": "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S3822289/9T4F68Q3TT4m/icecast",
+    "radioBrowserQuery": "Isoradio",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "tuttaita",
+    "name": "RAI Tutta Italiana",
+    "shortName": "TI",
+    "subtitle": "Canzone italiana 24h",
+    "streamURL": "https://icestreaming.rai.it/4.mp3",
+    "fallbackURL": "https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S2444220/HM9xhFhA0riM/icecast",
+    "radioBrowserQuery": "Rai Radio Tutta Italiana",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "rai3classica",
+    "name": "RAI 3 Classica",
+    "shortName": "CL",
+    "subtitle": "Musica sinfonica",
+    "streamURL": "https://icestreaming.rai.it/5.mp3",
+    "fallbackURL": null,
+    "radioBrowserQuery": "Rai Radio 3 Classica",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "rtl",
+    "name": "RTL 102.5",
+    "shortName": "RTL",
+    "subtitle": "Hit e informazione",
+    "streamURL": "https://streamingv2.shoutcast.com/rtl-1025",
+    "fallbackURL": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8",
+    "radioBrowserQuery": "RTL 102.5",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "radio24",
+    "name": "Radio 24",
+    "shortName": "24",
+    "subtitle": "News, economia e talk",
+    "streamURL": "http://shoutcast2.radio24.it:8000/;",
+    "fallbackURL": null,
+    "radioBrowserQuery": "Radio 24",
+    "isDefaultFavorite": true
+  },
+  {
+    "id": "capital",
+    "name": "Radio Capital",
+    "shortName": "CAP",
+    "subtitle": "Rock, pop e news",
+    "streamURL": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/master_ma.m3u8",
+    "fallbackURL": "https://nmcdn-4c4b867c89244861ac216426883d1ad0.msvdn.net/icecastRelay/S27527655/PgDUwbWSoFKn/icecast",
+    "radioBrowserQuery": "Radio Capital",
+    "isDefaultFavorite": true
+  },
+  {
+    "id": "deejay",
+    "name": "Radio Deejay",
+    "shortName": "DJ",
+    "subtitle": "Pop e conduzioni",
+    "streamURL": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/master_ma.m3u8",
+    "fallbackURL": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8",
+    "radioBrowserQuery": "Radio Deejay",
+    "isDefaultFavorite": true
+  },
+  {
+    "id": "rds",
+    "name": "RDS",
+    "shortName": "RDS",
+    "subtitle": "100% Grandi Successi",
+    "streamURL": "https://stream.rcs.revma.com/x3ab37sgn7uvv",
+    "fallbackURL": "https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8",
+    "radioBrowserQuery": "RDS",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "r105",
+    "name": "Radio 105",
+    "shortName": "105",
+    "subtitle": "Energy, pop e rock",
+    "streamURL": "https://icy.unitedradio.it/Radio105.mp3",
+    "fallbackURL": "http://icecast.unitedradio.it/Radio105.mp3",
+    "radioBrowserQuery": "Radio 105",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "radioitalia",
+    "name": "Radio Italia",
+    "shortName": "RI",
+    "subtitle": "Solo musica italiana",
+    "streamURL": "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8",
+    "fallbackURL": null,
+    "radioBrowserQuery": "Radio Italia Solo Musica Italiana",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "virgin",
+    "name": "Virgin Radio",
+    "shortName": "VR",
+    "subtitle": "Style Rock non-stop",
+    "streamURL": "https://icy.unitedradio.it/Virgin.mp3",
+    "fallbackURL": null,
+    "radioBrowserQuery": "Virgin Radio Italy",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "r101",
+    "name": "R101",
+    "shortName": "101",
+    "subtitle": "Pop e attualità",
+    "streamURL": "https://icy.unitedradio.it/r101",
+    "fallbackURL": "http://icecast.unitedradio.it/r101",
+    "radioBrowserQuery": "R101",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "subasio",
+    "name": "Radio Subasio",
+    "shortName": "SUB",
+    "subtitle": "Soft pop italiano",
+    "streamURL": "https://icy.unitedradio.it/Subasio.mp3",
+    "fallbackURL": null,
+    "radioBrowserQuery": "Radio Subasio",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "kisskiss",
+    "name": "Radio Kiss Kiss",
+    "shortName": "KK",
+    "subtitle": "Hit e intrattenimento",
+    "streamURL": "https://ice07.fluidstream.net/KissKiss.aac",
+    "fallbackURL": "http://ice07.fluidstream.net:8080/KissKiss.mp3",
+    "radioBrowserQuery": "Radio Kiss Kiss",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "rmc",
+    "name": "Radio Monte Carlo",
+    "shortName": "RMC",
+    "subtitle": "Musica ricercata",
+    "streamURL": "https://icy.unitedradio.it/RMC.mp3",
+    "fallbackURL": "http://icecast.unitedradio.it/RMC.mp3",
+    "radioBrowserQuery": "Radio Monte Carlo",
+    "isDefaultFavorite": false
+  },
+  {
+    "id": "m2o",
+    "name": "m2o",
+    "shortName": "m2o",
+    "subtitle": "Dance ed elettronica",
+    "streamURL": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/master_ma.m3u8",
+    "fallbackURL": "https://stream.laut.fm/m2o-originals-radio",
+    "radioBrowserQuery": "Radio m2o",
+    "isDefaultFavorite": false
+  }
+]
